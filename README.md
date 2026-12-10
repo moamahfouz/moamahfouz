@@ -1,27 +1,29 @@
 <h2> Hi 👋 I'm Mohamed Mahfouz <img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="30">  </h2>
-<img align='right' src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif" width="50%">
 
+**Senior Backend Engineer | Real-Time Systems | IoT & GPS Telematics**
 
-### 👇 A little more about me...  
+I design and build scalable backend systems, distributed services, and real-time data processing solutions.
 
-```javascript
-const mahfouz = {    
-    code: ["PHP", "Javascript", "Python", "NodeJs"],
-    askMeAbout: ["web dev", "tech", "app dev"],
-    technologies: {
-        PHP: {
-            php: ["Laravel", "blade", "spatie"],
-        },
-        JS: {
-            js: ["Node", "React", "Express", "Vuejs"],
-        },      
-        databases: ["mongo", "MySql", "sqlite"]
-    },
-    architecture: ["Serverless Architecture", "Progressive web applications", "Single page applications"],
-    currentFocus: "Nodejs & Laravel",
-    funFact: "There are two ways to write error-free programs; only the third one works"
-};
-```
+### 🚀 What I Do
+
+- Build high-performance APIs and microservices.
+- Develop IoT and GPS tracking solutions supporting 46,000+ vehicles.
+- Design real-time data pipelines and event-driven architectures.
+- Lead development teams and drive engineering best practices.
+
+### 🛠️ Tech Stack
+
+- **Languages:** PHP, JavaScript, TypeScript, Python
+- **Backend:** Laravel, Node.js
+- **Databases:** MySQL, Redis
+- **Infrastructure:** AWS, Docker, Kubernetes, Nginx
+- **Protocols:** TCP/IP, MQTT, WebSocket, SSE
+
+### 📚 Currently Exploring
+
+- AWS Solutions Architecture
+- Rust programming
+- Distributed systems and cloud-native architectures
 
 
 ### 📫 Contact
