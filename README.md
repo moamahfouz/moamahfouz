@@ -32,7 +32,5 @@ I design and build scalable backend systems, distributed services, and real-time
 
 
 ## Skills
-[![My Skills]([https://skillicons.dev/icons?i=php,laravel,mysql,regex,bots,docker,git,graphql,jquery,js&theme=dark](https://skillicons.dev/icons?i=php,js,py,laravel,nodejs,react,mysql,redis,aws,docker,kubernetes,nginx,linux,bash,git,githubactions&theme=dark))](# "php,js,py,laravel,nodejs,react,mysql,redis,aws,docker,kubernetes,nginx,linux,bash,git,githubactions")
-
-
+[![My Skills](https://skillicons.dev/icons?i=php,js,py,laravel,nodejs,react,mysql,redis,aws,docker,kubernetes,nginx,linux,bash,git,githubactions&theme=dark&perline=8)](https://skillicons.dev)
 
