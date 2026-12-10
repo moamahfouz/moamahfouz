@@ -7,7 +7,7 @@ I design and build scalable backend systems, distributed services, and real-time
 ### 🚀 What I Do
 
 - Build high-performance APIs and microservices.
-- Develop IoT and GPS tracking solutions supporting 46,000+ vehicles.
+- Develop IoT and GPS tracking solutions supporting 50K+ vehicles.
 - Design real-time data pipelines and event-driven architectures.
 - Lead development teams and drive engineering best practices.
 
